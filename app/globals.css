@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  --color-ocean-blue: #0077be;
+  --color-ocean-dark: #005a9e;
+  --color-navy: #0a192f;
+  --color-navy-light: #112240;
+  --color-orange: #ff6b00;
+  --color-orange-hover: #e05e00;
 }
 
 @media (prefers-color-scheme: dark) {
